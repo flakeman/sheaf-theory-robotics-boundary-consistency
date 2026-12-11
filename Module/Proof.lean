@@ -1,0 +1,1 @@
+/- Please paste `Module/Proof.lean` and `Challenge.lean`. The build log shows that `Proof.lean` has syntax errors, but it does not show the declarations or theorem statements needed to repair it. `Challenge.lean` also imports `SheafRobotics`, which is missing from the build path. -/
